@@ -1,0 +1,6 @@
+bb75587 Add simulation files and evidence
+a86e822 Add Git ignore configuration
+cadac7b Document AI assistance
+0231b11 Add project documentation and test cases
+75f67d4 Add sensor statistics test harness
+80f601b Implement sensor statistics functions
