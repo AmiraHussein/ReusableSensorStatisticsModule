@@ -1,0 +1,47 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x370
+load:0x403c9700,len:0x900
+load:0x403cc700,len:0x2364
+entry 0x403c98ac
+================================
+Sensor Statistics Test Harness
+================================
+
+--- Min/Max Tests ---
+TC01 - Positive Min | Expected: 10.0000 | Actual: 10.0000 | PASS
+TC02 - Positive Max | Expected: 40.0000 | Actual: 40.0000 | PASS
+TC03 - Negative Min | Expected: -30.0000 | Actual: -30.0000 | PASS
+TC04 - Negative Max | Expected: -5.0000 | Actual: -5.0000 | PASS
+TC05 - Single Element Min | Expected: 42.0000 | Actual: 42.0000 | PASS
+TC06 - Single Element Max | Expected: 42.0000 | Actual: 42.0000 | PASS
+TC07 - Zero Size Min Unchanged | Expected: 100.0000 | Actual: 100.0000 | PASS
+TC08 - Zero Size Max Unchanged | Expected: 200.0000 | Actual: 200.0000 | PASS
+
+--- Moving Average Tests ---
+TC09 - Average 1 | Expected: 10.0000 | Actual: 10.0000 | PASS
+TC10 - Average 2 | Expected: 15.0000 | Actual: 15.0000 | PASS
+TC11 - Average 3 | Expected: 20.0000 | Actual: 20.0000 | PASS
+TC12 - Average 4 | Expected: 25.0000 | Actual: 25.0000 | PASS
+TC13 - Average 5 | Expected: 30.0000 | Actual: 30.0000 | PASS
+TC14 - Average After Wraparound | Expected: 40.0000 | Actual: 40.0000 | PASS
+TC15 - Fractional Average 1 | Expected: 1.5000 | Actual: 1.5000 | PASS
+TC16 - Fractional Average 2 | Expected: 2.0000 | Actual: 2.0000 | PASS
+TC17 - Fractional Average 3 | Expected: 2.4167 | Actual: 2.4167 | PASS
+
+--- Threshold Tests ---
+TC18 - Below Threshold | PASS
+TC19 - Within Thresholds | PASS
+TC20 - Above Threshold | PASS
+TC21 - Lower Boundary | PASS
+TC22 - Upper Boundary | PASS
+
+================================
+TEST SUMMARY
+Passed: 22
+Failed: 0
+ALL TESTS PASSED
+================================
